@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: raw
+    database: STAGING_DB
+    schema: ECOM
+
+    tables:
+      - name: raw_customers
+      - name: raw_order
+      - name: raw_order_items
+      - name: raw_payments
+      - name: raw_products
