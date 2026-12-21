@@ -1,0 +1,47 @@
+==================== 2026-12-21T18:53:25.821976Z | 01a299f3-8fbc-79a2-92a3-8323fe500c8c ====================
+18:53:25.822061 [info ]: Installing dbt project and profile setup
+18:53:25.823038 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+18:53:25.823064 [info ]: Success Project created successfully!
+18:53:25.823079 [info ]: Info Project name: ecommerce_project
+18:53:25.823090 [info ]: Info Project directory: ecommerce_project
+18:53:25.823107 [info ]: Info Setting up your profile...
+18:53:25.823142 [info ]: Info Creating new profile...
+18:57:07.826292 [info ]: Success Profile written to /home/kali/.dbt/profiles.yml
+18:57:07.826495 [info ]: Validating profile inputs, adapters, and connection
+
+18:57:07.826567 [info ]: dbt 2.0.20
+18:57:07.827306 [info ]: Started loading project
+18:57:07.829762 [info ]: Loading ~/.dbt/profiles.yml
+18:57:07.831294 [info ]: Finished loading project [  0.00s]
+18:57:07.831382 [info ]: Started debugging
+18:57:07.831440 [info ]: Debugging profile: dev
+18:57:07.831466 [info ]: Debugging dbt version: 2.0.20
+18:57:07.831477 [info ]: Debugging platform: linux x86_64 (unix)
+18:57:07.831492 [info ]: Debugging adapter type: snowflake (remote)
+18:57:07.832805 [info ]: Debugging dependencies:
+  git: OK
+18:57:07.832876 [info ]: Debugging connection:
+  "account": "QUTPQRN-ZP54496",
+  "user": "PRAJJWALJAISWAL",
+  "database": "STAGING_DB",
+  "warehouse": "COMPUTE_WH",
+  "schema": "ECOM",
+  "role": "ACCOUNTADMIN"
+18:57:07.833239 [debug]: Snowflake driver resolved: snowflake 0.21.0.dev+dbt0.21.26
+18:57:25.216583 [debug]: borrow_tlocal_connection() took 17.383378091s
+18:57:25.222051 [debug]: create_debug_span(...).entered() took 25.207µs
+18:57:26.322094 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.099963822s
+18:57:26.322173 [debug]: reader.schema() took 1.273µs
+18:57:26.330720 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 1.108629143s
+18:57:26.331006 [debug]: concat_batches + normalize_result_column_names took 193.327µs
+18:57:26.331178 [debug]: record_current_span_status_from_attrs took 98.155µs
+18:57:26.331269 [debug]: Query executed on node unknown:
+select 1 as id
+18:57:26.331383 [debug]: drop(query_span_guard) (span exit/export) took 140.779µs
+18:57:26.331557 [debug]: adapter.execute() (full call, incl. adbc_execute_with_options) took 1.114897712s
+18:57:26.331657 [info ]: Debugging connection test: OK (18.5s)
+18:57:26.332582 [info ]: Debugged All checks passed!
+18:57:26.332742 [info ]: Finished debugging [ 18.50s]
+18:57:27.887868 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully for target 'dev' [4m 2s]
